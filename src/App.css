@@ -1,0 +1,37 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 80px; 
+  background-color: var(--background-dark);
+  color: var(--white);
+  font-family: var(--font-main);
+   overflow-x: hidden;
+}
+a {
+  color: var(--white);
+}
+html {
+  scroll-behavior: smooth;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.footer-section a,
+.footer-section a:visited,
+.footer-section a:active,
+.footer-section a[href^="mailto"],
+.footer-section a[href^="tel"] {
+  color: #e4b44d !important;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #fff !important;
+  text-decoration: underline;
+}

@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #000; /* Black background for whole site */
+  color: #fff; /* White text globally */
+  font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+min-width: 320px;
+}
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #e4b44d;
+    background-color: black;
+  }
+  a:hover {
+    color: #e4b44d;
+  }
+  button {
+    background-color: goldenrod;
+  }
+}
